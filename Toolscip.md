@@ -1,5 +1,4 @@
-# TOOLSCIP
-### Welcome to the __toolscip__ wiki!
+Welcome to the __toolscip__ wiki!
 
 This is the JavaScript toolkit for the Unified Smart Contracts Integration.
 
